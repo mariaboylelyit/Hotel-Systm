@@ -122,6 +122,17 @@ public class Employee extends Person implements Payable, Serializable {
 		
 		return salary;
 	}
+	
+	public double calculateBonus(){
+		double bonus;
+		if(salary < 50000)
+			bonus=(salary/100)*5;
+		else
+			bonus=(salary/100)*2;
+		
+		return bonus;
+	}
+
 	// read() method – add to Employee class and finish it! 
 	public boolean read() { 
 		JTextField txtFirstName = new JTextField(); 
